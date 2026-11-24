@@ -95,6 +95,16 @@ nav:
       - 备考-第7章 结构和链表: past-exam-question/07-structs-linked-list.md
       - 备考-第8章 数据文件处理技术: past-exam-question/08-file-io.md
       - 备考-第9章 算法设计技术基础: past-exam-question/09-algorithms.md
+  - 教材课后习题答案:
+      - 习题自测进度: homework-book/reading.md
+      - 第二章 · 基本数据类型及其运算: homework-book/chapter-2.md
+      - 第三章 · 结构化程序设计: homework-book/chapter-3.md
+      - 第四章 · 数组: homework-book/chapter-4.md
+      - 第五章 · 函数: homework-book/chapter-5.md
+      - 第六章 · 指针和引用: homework-book/chapter-6.md
+      - 第七章 · 结构和链表: homework-book/chapter-7.md
+      - 第八章 · 数据文件处理技术: homework-book/chapter-8.md
+      - 第九章 · 算法设计技术基础: homework-book/chapter-9.md
   - 数学分析-陈纪修-上册:
       - 教材 PDF: math-analysis/material.md
       - (1) 集合与映射: math-analysis/01-sets.md
