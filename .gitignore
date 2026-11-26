@@ -26,3 +26,6 @@ docs/homework-book/*.pdf
 
 # 期中考试的答卷照片与转录代码, 含学生姓名学号, 由 Syncthing 从本机同步进来
 docs/midterm-score/期中考卷批改/
+
+# .claude 软链接指向 .agents，不进仓库
+.claude
