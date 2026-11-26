@@ -32,7 +32,8 @@ icon: material/bookshelf
 | 10月29日 | [第7讲 数组 2](https://mind-city-1379176255.cos.ap-shanghai.myqcloud.com/26%E7%A8%8B%E8%AE%BE-%E7%AC%AC7%E8%AE%B2-%E6%95%B0%E7%BB%84-2.pdf?v=20261106)                                                                                                                      |
 | 11月5日  | [第8讲 函数](https://mind-city-1379176255.cos.ap-shanghai.myqcloud.com/26%E7%A8%8B%E8%AE%BE-%E7%AC%AC8%E8%AE%B2-%E5%87%BD%E6%95%B0.pdf?v=20261106)                                                                                                                          |
 | 11月19日 | [第9讲 作用域规则和编译预处理命令](https://mind-city-1379176255.cos.ap-shanghai.myqcloud.com/26%E7%A8%8B%E8%AE%BE-%E7%AC%AC9%E8%AE%B2-%E4%BD%9C%E7%94%A8%E5%9F%9F%E8%A7%84%E5%88%99%E5%92%8C%E7%BC%96%E8%AF%91%E9%A2%84%E5%A4%84%E7%90%86%E5%91%BD%E4%BB%A4.pdf?v=20261106) |
-| 11月26日 | [第10讲 指针与引用 1](https://mind-city-1379176255.cos.ap-shanghai.myqcloud.com/26%E7%A8%8B%E8%AE%BE-%E7%AC%AC10%E8%AE%B2-%E6%8C%87%E9%92%88%E4%B8%8E%E5%BC%95%E7%94%A8-1.pdf) |
+| 11月26日 | [第10讲 指针与引用 1](https://mind-city-1379176255.cos.ap-shanghai.myqcloud.com/26%E7%A8%8B%E8%AE%BE-%E7%AC%AC10%E8%AE%B2-%E6%8C%87%E9%92%88%E4%B8%8E%E5%BC%95%E7%94%A8-1.pdf?v=20261126) |
+| 12月3日  | [第11讲 指针与引用 2](https://mind-city-1379176255.cos.ap-shanghai.myqcloud.com/26%E7%A8%8B%E8%AE%BE-%E7%AC%AC11%E8%AE%B2-%E6%8C%87%E9%92%88%E4%B8%8E%E5%BC%95%E7%94%A8-2.pdf?v=20261126) |
 
 !!! tip "课件会陆续补齐"
     后面的讲次上传之后，会在这里和下面的课程安排里一起更新。
