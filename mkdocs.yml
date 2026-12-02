@@ -53,6 +53,7 @@ nav:
       - 实用工具推荐: setup/useful.md
       - (0) 图灵完备游戏: setup/turing-complete.md
       - (0) Win11 基础教程: setup/win11.md
+      - (1) WorkBuddy 安装指南: setup/workbuddy.md
       - (2) Dev-C++ 环境搭建 (可选): setup/dev-cpp.md
       - (2) WSL 环境搭建: setup/wsl.md
       - (3) VSCode 入门教程: setup/vscode.md
