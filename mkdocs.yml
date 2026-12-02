@@ -36,6 +36,30 @@ nav:
   - 期中考试专栏:
       - 成绩查询（学邮）: midterm-score/check.md
       - 试卷参考答案: midterm-score/answer.md
+  - 编程作业:
+      - 作业完成情况: homework-code/completion.md
+      - 作业1：整数加法: homework-code/01-add.md
+      - 作业2：整数的和差积商余: homework-code/02-arith.md
+      - 作业3：秒数换算: homework-code/03-time.md
+      - 作业4：计算平均分: homework-code/04-avg.md
+      - 作业5：三数排序: homework-code/05-sort.md
+      - 作业6：绩点换算: homework-code/06-gpa.md
+      - 作业7：多个数的平均分: homework-code/07-n-avg.md
+      - 作业8：多个的四则运算: homework-code/08-n-arith.md
+      - 作业9：很多个数的平均分: homework-code/09-avg-filter.md
+      - 作业10：逆序输出: homework-code/10-reverse.md
+      - 作业11：回文判断: homework-code/11-palindrome.md
+      - 作业12：字母计数: homework-code/12-letter-count.md
+      - 作业13：矩阵转置: homework-code/13-transpose.md
+      - 作业14：矩阵乘法: homework-code/14-matmul.md
+      - 作业15：冒泡排序: homework-code/15-bubble-sort.md
+      - 作业16：选择排序: homework-code/16-selection-sort.md
+      - 作业17：插入排序: homework-code/17-insertion-sort.md
+      - 作业18：三角形周长: homework-code/18-triangle-perimeter.md
+      - 作业19：哥德巴赫猜想验证: homework-code/19-goldbach.md
+      - 作业20：比赛评委打分: homework-code/20-judge-score.md
+      - 作业21：汉诺塔: homework-code/21-hanoi.md
+      - 作业22：快速幂: homework-code/22-fast-power.md
   - 洛谷-力扣题单:
       - 题单完成情况: coding/index.md
       - (1) 题单-顺序结构: coding/01-sequence.md
@@ -64,30 +88,6 @@ nav:
       - (8) 助教的笔记仓库(参考): setup/markdown-repo.md
       - (9) Python 环境配置: setup/python-env.md
       - (10) Python 语法入门: setup/python-syntax.md
-  - 编程作业:
-      - 作业完成情况: homework-code/completion.md
-      - 作业1：整数加法: homework-code/01-add.md
-      - 作业2：整数的和差积商余: homework-code/02-arith.md
-      - 作业3：秒数换算: homework-code/03-time.md
-      - 作业4：计算平均分: homework-code/04-avg.md
-      - 作业5：三数排序: homework-code/05-sort.md
-      - 作业6：绩点换算: homework-code/06-gpa.md
-      - 作业7：多个数的平均分: homework-code/07-n-avg.md
-      - 作业8：多个的四则运算: homework-code/08-n-arith.md
-      - 作业9：很多个数的平均分: homework-code/09-avg-filter.md
-      - 作业10：逆序输出: homework-code/10-reverse.md
-      - 作业11：回文判断: homework-code/11-palindrome.md
-      - 作业12：字母计数: homework-code/12-letter-count.md
-      - 作业13：矩阵转置: homework-code/13-transpose.md
-      - 作业14：矩阵乘法: homework-code/14-matmul.md
-      - 作业15：冒泡排序: homework-code/15-bubble-sort.md
-      - 作业16：选择排序: homework-code/16-selection-sort.md
-      - 作业17：插入排序: homework-code/17-insertion-sort.md
-      - 作业18：三角形周长: homework-code/18-triangle-perimeter.md
-      - 作业19：哥德巴赫猜想验证: homework-code/19-goldbach.md
-      - 作业20：比赛评委打分: homework-code/20-judge-score.md
-      - 作业21：汉诺塔: homework-code/21-hanoi.md
-      - 作业22：快速幂: homework-code/22-fast-power.md
   - 备考题库:
       - 题库索引: past-exam-question/index.md
       - 备考-第1章 程序设计基础: past-exam-question/01-basics.md

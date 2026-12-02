@@ -124,3 +124,29 @@ user-invocable: true
 3. **真实 `isolate` 沙箱端到端验证**：确认 `judge_ready()` 为 `True`，通过 `BoxPool` 和 `judge_submission` 对每道新题的参考 C 代码跑完所有测试点，确保全部返回 `AC`。
 4. **重启判题服务（按需）**：若修改了 `judge/` 代码或确认后台缓存，执行 `systemctl --user restart mind-city-judge` 并检查 `systemctl --user is-active mind-city-judge` 为 `active`。
 5. **交付收尾**：不擅自 `git commit` 或 `push`；向用户列出改动文件与验证结果，等待用户确认后再按 `push` skill 提交与部署。
+
+## 7. 生成微信群通知
+
+新作业部署上线或用户要求生成群通知时，按以下纯文本格式输出（不加 Markdown 标记，方便直接复制到微信群）；中间按知识点主题分组列出本次新增作业：
+
+```text
+同学们，大家记得完成并提交一下新发布的编程作业
+
+网站：https://mind-city.com
+位置：左侧菜单 → 编程作业
+
+<主题分组 1>
+作业X：<题名>
+作业Y：<题名>
+
+<主题分组 2>
+作业Z：<题名>
+
+粘贴代码提交后，页面下方会显示每个测试点的结果
+如果所有测试点都通过，会自动登记同学的该作业已完成
+
+作业的实时完成情况：https://mind-city.com/homework-code/completion
+```
+
+- 题目行格式为 `作业N：题名`（冒号后不加空格），例如 `作业18：三角形周长`。
+- 若用户指定写入草稿文件（如 `demo.md`），写完后注意不要将该草稿文件提交进 git。
