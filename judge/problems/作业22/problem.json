@@ -1,5 +1,5 @@
 {
-  "title": "作业 22：快速幂",
+  "title": "作业 22：汉诺塔",
   "compile_flags": [
     "-O2",
     "-std=gnu23",

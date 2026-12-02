@@ -58,8 +58,9 @@ nav:
       - 作业18：三角形周长: homework-code/18-triangle-perimeter.md
       - 作业19：哥德巴赫猜想验证: homework-code/19-goldbach.md
       - 作业20：比赛评委打分: homework-code/20-judge-score.md
-      - 作业21：汉诺塔: homework-code/21-hanoi.md
-      - 作业22：快速幂: homework-code/22-fast-power.md
+      - 作业21：二分查找: homework-code/21-binary-search.md
+      - 作业22：汉诺塔: homework-code/22-hanoi.md
+      - 作业23：快速幂: homework-code/23-fast-power.md
   - 洛谷-力扣题单:
       - 题单完成情况: coding/index.md
       - (1) 题单-顺序结构: coding/01-sequence.md

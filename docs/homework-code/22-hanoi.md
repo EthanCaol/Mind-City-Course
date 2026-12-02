@@ -2,7 +2,7 @@
 icon: material/pencil-outline
 ---
 
-# 作业 21：汉诺塔
+# 作业 22：汉诺塔
 
 有 A、B、C 三根柱子，最初 A 柱上从上到下按从小到大的顺序叠放着 n 个圆盘。现在要把所有圆盘从 A 柱移动到 C 柱，可以借助 B 柱，每次只能移动最上面的一个圆盘，且任何时候都不能把大圆盘放在小圆盘上面。请按顺序输出每一步的移动方案。
 
@@ -54,7 +54,7 @@ B -> C
     - 助教服务器的性能有限，建议先自测再提交
     - 2 分钟最多交 5 次，如果提交太频繁会被拒绝，稍后再提交即可
 
-<div class="judge" id="judge" data-homework="作业21">
+<div class="judge" id="judge" data-homework="作业22">
   <div class="judge__bar">
     <label class="judge__label" for="judge-id">你的学号：</label>
     <input id="judge-id" class="judge__id" type="text" inputmode="numeric" autocomplete="off" maxlength="11" placeholder="11位学号">

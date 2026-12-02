@@ -1,5 +1,5 @@
 {
-  "title": "作业 21：汉诺塔",
+  "title": "作业 21：二分查找",
   "compile_flags": [
     "-O2",
     "-std=gnu23",

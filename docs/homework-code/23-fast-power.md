@@ -2,7 +2,7 @@
 icon: material/pencil-outline
 ---
 
-# 作业 22：快速幂
+# 作业 23：快速幂
 
 从键盘读入三个整数 a、b、p，计算 $a^b \bmod p$ 的结果。
 
@@ -58,7 +58,7 @@ icon: material/pencil-outline
     - 助教服务器的性能有限，建议先自测再提交
     - 2 分钟最多交 5 次，如果提交太频繁会被拒绝，稍后再提交即可
 
-<div class="judge" id="judge" data-homework="作业22">
+<div class="judge" id="judge" data-homework="作业23">
   <div class="judge__bar">
     <label class="judge__label" for="judge-id">你的学号：</label>
     <input id="judge-id" class="judge__id" type="text" inputmode="numeric" autocomplete="off" maxlength="11" placeholder="11位学号">
