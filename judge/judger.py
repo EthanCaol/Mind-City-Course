@@ -56,7 +56,10 @@ def _compile(box: Box, problem: Problem) -> JudgeOutcome | None:
 
     源码由调用方提前写进 box（`judge_submission` 负责）。
     """
-    argv = ["/usr/bin/gcc", *problem.compile_flags, "-o", BINARY, SOURCE]
+    # -l* 链接库选项必须放在源文件之后，否则 GNU ld 会忽略尚未被引用的符号
+    cflags = [f for f in problem.compile_flags if not f.startswith("-l")]
+    libs = [f for f in problem.compile_flags if f.startswith("-l")]
+    argv = ["/usr/bin/gcc", *cflags, "-o", BINARY, SOURCE, *libs]
     run = box.run(
         argv,
         problem.compile_limits,

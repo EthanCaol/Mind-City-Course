@@ -83,6 +83,11 @@ nav:
       - 作业15：冒泡排序: homework-code/15-bubble-sort.md
       - 作业16：选择排序: homework-code/16-selection-sort.md
       - 作业17：插入排序: homework-code/17-insertion-sort.md
+      - 作业18：三角形周长: homework-code/18-triangle-perimeter.md
+      - 作业19：哥德巴赫猜想验证: homework-code/19-goldbach.md
+      - 作业20：比赛评委打分: homework-code/20-judge-score.md
+      - 作业21：汉诺塔: homework-code/21-hanoi.md
+      - 作业22：快速幂: homework-code/22-fast-power.md
   - 备考题库:
       - 题库索引: past-exam-question/index.md
       - 备考-第1章 程序设计基础: past-exam-question/01-basics.md

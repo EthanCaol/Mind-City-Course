@@ -1,0 +1,91 @@
+---
+icon: material/pencil-outline
+---
+
+# 作业 19：哥德巴赫猜想验证
+
+从键盘读入一个大于 2 的偶数 n，将它拆成两个质数之和并输出。如果有多种拆法，输出第一个加数最小的那一组。
+
+### 示例 1
+
+输入：
+
+```text
+10
+```
+
+输出：
+
+```text
+10=3+7
+```
+
+解析：`10` 可以拆成 `3+7` 或 `5+5`，第一个加数更小的是 `3+7`。
+
+### 示例 2
+
+输入：
+
+```text
+28
+```
+
+输出：
+
+```text
+28=5+23
+```
+
+### 提示
+
+- 输入一行一个偶数 n，范围是 4 到 100000
+- 输出一行，格式为 `n=p+q`（等号和加号两侧没有空格），行末换行
+- 可以定义一个判断质数的函数 `int is_prime(int x)`，返回 1 表示是质数，返回 0 表示不是质数
+- 小于 2 的整数不是质数，2 是最小的质数；判断 x 是否为质数时，枚举除数到 `i * i <= x` 即可
+- 从 2 开始从小到大枚举第一个加数 i，遇到第一组同时满足 `is_prime(i)` 和 `is_prime(n - i)` 的情况就输出并结束循环
+- 除结果外不用输出其他内容
+
+
+## 提交和评测
+
+!!! note "先自测，再提交"
+    - 使用 IDE 写好代码，先在本机运行一遍样例
+    - 所有样例通过后，再把代码粘贴到这里进行提交
+    - 助教服务器的性能有限，建议先自测再提交
+    - 2 分钟最多交 5 次，如果提交太频繁会被拒绝，稍后再提交即可
+
+<div class="judge" id="judge" data-homework="作业19">
+  <div class="judge__bar">
+    <label class="judge__label" for="judge-id">你的学号：</label>
+    <input id="judge-id" class="judge__id" type="text" inputmode="numeric" autocomplete="off" maxlength="11" placeholder="11位学号">
+    <button id="judge-submit" type="button">提交</button>
+  </div>
+
+  <div class="judge__editor">
+    <pre class="judge__gutter" id="judge-gutter" aria-hidden="true"></pre>
+    <pre class="judge__highlight" id="judge-highlight" aria-hidden="true"></pre>
+    <textarea id="judge-code" class="judge__code" spellcheck="false" placeholder="// 在这里粘贴你的代码"></textarea>
+  </div>
+
+  <p class="judge__progress" id="judge-progress" hidden></p>
+  <p class="judge__error" id="judge-error" hidden></p>
+  <p class="judge-summary" id="judge-summary" hidden></p>
+
+  <div class="judge__compile" id="judge-compile-error" hidden>
+    <p>编译未通过，报错信息如下：</p>
+    <pre></pre>
+  </div>
+
+  <div id="judge-cases" hidden></div>
+</div>
+
+
+!!! note "判题环境"
+
+    判题用的是服务器的 `isolate` 沙箱：
+
+    - 操作系统：Ubuntu-26.04
+    - 编译器：GCC 15.2.0
+    - 编译参数：`-O2 -std=gnu23`
+    - 每个测试点限时 1 秒
+    - 每个测试点限制内存 256 MB
