@@ -71,7 +71,7 @@ void find_minmax(const int *a, int n, int *min_val, int *max_val);
   <div class="judge__editor">
     <pre class="judge__gutter" id="judge-gutter" aria-hidden="true"></pre>
     <pre class="judge__highlight" id="judge-highlight" aria-hidden="true"></pre>
-    <textarea id="judge-code" class="judge__code" spellcheck="false" placeholder="// 在这里粘贴你的代码"></textarea>
+    <textarea id="judge-code" class="judge__code" spellcheck="false" placeholder="// 不需要写 main 函数，默认也不用写头文件，只需实现下面这个函数&#10;// void find_minmax(const int *a, int n, int *min_val, int *max_val) {&#10;//&#10;// }"></textarea>
   </div>
 
   <p class="judge__progress" id="judge-progress" hidden></p>
