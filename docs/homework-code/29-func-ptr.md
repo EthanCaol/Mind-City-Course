@@ -70,7 +70,7 @@ int aggregate(const int *a, int n, int (*op)(int, int));
   <div class="judge__editor">
     <pre class="judge__gutter" id="judge-gutter" aria-hidden="true"></pre>
     <pre class="judge__highlight" id="judge-highlight" aria-hidden="true"></pre>
-    <textarea id="judge-code" class="judge__code" spellcheck="false" placeholder="// 不需要写 main 函数，默认也不用写头文件，只需实现下面这个函数&#10;// int aggregate(const int *a, int n, int (*op)(int, int)) {&#10;//&#10;// }"></textarea>
+    <textarea id="judge-code" class="judge__code" spellcheck="false" placeholder="// 不需要写 main 函数&#10;// 默认也不用写头文件&#10;// 只需实现下面这个函数&#10;//&#10;// int aggregate(const int *a, int n, int (*op)(int, int)) {&#10;//&#10;// }"></textarea>
   </div>
 
   <p class="judge__progress" id="judge-progress" hidden></p>
