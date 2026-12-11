@@ -18,6 +18,7 @@ from .verdict import judge_compile, judge_run
 log = logging.getLogger("judge.judger")
 
 SOURCE = "main.c"
+DRIVER = "driver.c"
 BINARY = "main"
 IN = "in.txt"
 OUT = "out.txt"
@@ -59,7 +60,8 @@ def _compile(box: Box, problem: Problem) -> JudgeOutcome | None:
     # -l* 链接库选项必须放在源文件之后，否则 GNU ld 会忽略尚未被引用的符号
     cflags = [f for f in problem.compile_flags if not f.startswith("-l")]
     libs = [f for f in problem.compile_flags if f.startswith("-l")]
-    argv = ["/usr/bin/gcc", *cflags, "-o", BINARY, SOURCE, *libs]
+    sources = [SOURCE, DRIVER] if problem.driver_source is not None else [SOURCE]
+    argv = ["/usr/bin/gcc", *cflags, "-o", BINARY, *sources, *libs]
     run = box.run(
         argv,
         problem.compile_limits,
@@ -124,6 +126,8 @@ def _overall(cases: list[CaseOutcome]) -> str:
 def judge_submission(box: Box, source: str, problem: Problem) -> JudgeOutcome:
     """判一份提交。box 由调用方通过 `BoxPool.acquire()` 提供，生命周期也由它管。"""
     box.put_text(SOURCE, source)
+    if problem.driver_source is not None:
+        box.put_text(DRIVER, problem.driver_source)
 
     failed = _compile(box, problem)
     if failed is not None:

@@ -56,6 +56,7 @@ class Problem:
     compile_limits: Limits
     run_limits: Limits
     cases: tuple[TestCase, ...]
+    driver_source: str | None = None
 
     @property
     def total_cases(self) -> int:
@@ -131,6 +132,9 @@ def load_problem(slug: str) -> Problem:
     run_limits = _limits_from(config.RUN_LIMITS, meta.get("run_limits"))
     flags = tuple(meta.get("compile_flags", ("-O2", "-std=gnu23", "-Wall", "-DONLINE_JUDGE")))
 
+    driver_path = problem_dir / "driver.c"
+    driver_source = driver_path.read_text(encoding="utf-8") if driver_path.is_file() else None
+
     return Problem(
         slug=slug,
         title=meta.get("title", slug),
@@ -138,6 +142,7 @@ def load_problem(slug: str) -> Problem:
         compile_limits=compile_limits,
         run_limits=run_limits,
         cases=tuple(_discover_cases(problem_dir)),
+        driver_source=driver_source,
     )
 
 

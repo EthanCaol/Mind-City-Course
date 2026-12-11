@@ -61,6 +61,12 @@ nav:
       - 作业21：二分查找: homework-code/21-binary-search.md
       - 作业22：汉诺塔: homework-code/22-hanoi.md
       - 作业23：快速幂: homework-code/23-fast-power.md
+      - 作业24：数组最值: homework-code/24-minmax-ptr.md
+      - 作业25：原地移除元素: homework-code/25-remove-element.md
+      - 作业26：合并有序数组: homework-code/26-merge-sorted.md
+      - 作业27：删除指定字符: homework-code/27-delete-char.md
+      - 作业28：子串查找: homework-code/28-str-find.md
+      - 作业29：函数指针统计: homework-code/29-func-ptr.md
   - 洛谷-力扣题单:
       - 题单完成情况: coding/index.md
       - (1) 题单-顺序结构: coding/01-sequence.md
