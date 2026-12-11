@@ -33,9 +33,6 @@ nav:
   - 站点首页: index.md
   - 课程资料: material.md
   - 站点计划: plan.md
-  - 期中考试专栏:
-      - 成绩查询（学邮）: midterm-score/check.md
-      - 试卷参考答案: midterm-score/answer.md
   - 编程作业:
       - 作业完成情况: homework-code/completion.md
       - 作业1：整数加法: homework-code/01-add.md
@@ -126,6 +123,9 @@ nav:
       - (6) 不定积分: math-analysis/06-indefinite-integral.md
       - (7) 定积分: math-analysis/07-definite-integral.md
       - (8) 反常积分: math-analysis/08-improper-integral.md
+  - 期中考试专栏:
+      - 成绩查询（学邮）: midterm-score/check.md
+      - 试卷参考答案: midterm-score/answer.md
 
 markdown_extensions:
   # 段落内的单个换行渲染成 <br>。本站文档按「一行一个短句」写，VSCode 预览也开着
